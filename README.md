@@ -1,0 +1,2 @@
+# conversational-nursing-diagnosis
+1D CNN FOR MAPPING NATURAL LANGUAGE PATEINT SYMPTOMS TO DAIGNOSIS 
